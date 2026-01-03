@@ -1,0 +1,9 @@
+Student_ID,Name,Age,Course,Marks,Passed
+101,Rahul,20,Math,85,TRUE
+102,Aisha,21,Math,78,TRUE
+103,Aman,19,Physics,92,TRUE
+104,Neha,22,Physics,67,TRUE
+105,Rohit,20,Math,45,FALSE
+106,Pooja,21,CS,88,TRUE
+107,Karan,19,CS,34,FALSE
+108,Simran,22,Math,73,TRUE
